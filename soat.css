@@ -1,0 +1,36 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    font-family: sans-serif;
+    transition: 0.4s;
+}
+
+
+.pomodoro{
+    background-color: crimson;
+}
+
+.qisqa{
+    background-color: seagreen;
+}
+
+.uzoq{
+    background-color: steelblue;
+}
+
+.vaqt{
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}

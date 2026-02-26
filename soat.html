@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="soat.css">
+    <title>Pomodoro</title>
+</head>
+<body id="tana" class="pomodoro">
+
+    <div class="asosiy">
+
+        <div class="rejimlar">
+            <button onclick="pomodoro()">Pomodoro</button>
+            <button onclick="qisqa()">Short Break</button>
+            <button onclick="uzoq()">Long Break</button>
+        </div>
+
+        <div class="vaqt">
+            <h1 id="minut">25</h1>
+            <h1>:</h1>
+            <h1 id="sekund">00</h1>
+        </div>
+
+        <div class="tugmalar">
+            <button onclick="boshlash()">Start</button>
+            <button onclick="pauza()">Pause</button>
+        </div>
+
+    </div>
+
+<script src="soat.js"></script>
+</body>
+</html>
